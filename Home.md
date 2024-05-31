@@ -16,4 +16,4 @@ As research and development progresses in the system, more features will be adde
 It is ideal to keep your mod up to date with the latest version of this system. In MCreator you can import procedures which we will provide so updating is a bit easier to manage.
 
 # Getting Started
-1. Learn [About NBT Variables]()
+1. [Learn About NBT Variables](https://github.com/MCreator-Examples/MCreator-Systems/wiki/About-NBT-Variables)
